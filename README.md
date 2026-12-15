@@ -12,7 +12,7 @@ non-interactive mode as a managed AI agent inside a Paperclip company.
 
 ## Installation
 
-> ⚠️ This adapter requires Paperclip `2026.1207.0` or later (external plugin API).
+> ⚠️ This adapter requires Paperclip `2026.1214.0` or later (external plugin API).
 
 ### From npm
 
