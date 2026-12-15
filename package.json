@@ -1,25 +1,48 @@
 {
   "name": "@ibm.ludovic.gasc/adapter-bob-shell",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Paperclip external adapter for IBM Bob Shell (bob run) non-interactive task runner",
   "license": "MIT",
   "homepage": "https://github.com/ludovic-gasc/paperclip-adapter-bob-shell",
-  "bugs": { "url": "https://github.com/ludovic-gasc/paperclip-adapter-bob-shell/issues" },
-  "repository": { "type": "git", "url": "https://github.com/ludovic-gasc/paperclip-adapter-bob-shell" },
+  "bugs": {
+    "url": "https://github.com/ludovic-gasc/paperclip-adapter-bob-shell/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ludovic-gasc/paperclip-adapter-bob-shell"
+  },
   "type": "module",
   "paperclip": {
     "adapterUiParser": "1.0.0"
   },
   "exports": {
-    ".":           { "types": "./dist/index.d.ts",            "import": "./dist/index.js" },
-    "./server":    { "types": "./dist/server/index.d.ts",     "import": "./dist/server/index.js" },
-    "./ui":        { "types": "./dist/ui/index.d.ts",         "import": "./dist/ui/index.js" },
-    "./ui-parser": { "types": "./dist/ui-parser.d.ts",        "import": "./dist/ui-parser.js" },
-    "./cli":       { "types": "./dist/cli/index.d.ts",        "import": "./dist/cli/index.js" }
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./server": {
+      "types": "./dist/server/index.d.ts",
+      "import": "./dist/server/index.js"
+    },
+    "./ui": {
+      "types": "./dist/ui/index.d.ts",
+      "import": "./dist/ui/index.js"
+    },
+    "./ui-parser": {
+      "types": "./dist/ui-parser.d.ts",
+      "import": "./dist/ui-parser.js"
+    },
+    "./cli": {
+      "types": "./dist/cli/index.d.ts",
+      "import": "./dist/cli/index.js"
+    }
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
-  "files": ["dist", "README.md"],
+  "files": [
+    "dist",
+    "README.md"
+  ],
   "scripts": {
     "build": "tsc",
     "dev": "tsc --watch",
@@ -29,7 +52,7 @@
     "clean": "Remove-Item -Recurse -Force dist -ErrorAction SilentlyContinue"
   },
   "dependencies": {
-    "@paperclipai/adapter-utils": "^2026.1207.0",
+    "@paperclipai/adapter-utils": "^2026.1214.0",
     "picocolors": "^1.1.1"
   },
   "devDependencies": {
@@ -37,6 +60,16 @@
     "typescript": "^7.0.2",
     "vitest": "^4.1.11"
   },
-  "engines": { "node": ">=24.11.0" },
-  "keywords": ["paperclip", "adapter", "ibm", "bob", "bob-shell", "ai", "agent"]
+  "engines": {
+    "node": ">=24.11.0"
+  },
+  "keywords": [
+    "paperclip",
+    "adapter",
+    "ibm",
+    "bob",
+    "bob-shell",
+    "ai",
+    "agent"
+  ]
 }
